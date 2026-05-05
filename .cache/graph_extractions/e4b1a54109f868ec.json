@@ -1,0 +1,1 @@
+{"entities": [{"name": "Igor Babuschkin", "type": "Person", "aliases": []}, {"name": "Google DeepMind", "type": "Org", "aliases": []}], "relations": [{"source": "Igor Babuschkin", "target": "Google DeepMind", "type": "FORMERLY_WORKED_AT", "evidence": "Igor Babuschkin is associated with former work at Google DeepMind", "confidence": 0.82}]}

@@ -1,0 +1,3 @@
+{"question":"Ai liên quan tới dự án X và quyết định nào ảnh hưởng tới deadline?","answer":"Thay bằng đáp án chuẩn của bạn sau khi có data.","expected_entities":["du_an_x"],"tags":["multi-hop","ownership"]}
+{"question":"Tài liệu nào mâu thuẫn với chính sách A?","answer":"Thay bằng đáp án chuẩn của bạn sau khi có data.","expected_entities":["chinh_sach_a"],"tags":["comparison"]}
+

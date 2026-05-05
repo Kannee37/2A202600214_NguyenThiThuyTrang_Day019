@@ -1,0 +1,1 @@
+{"entities": [{"name": "Dario Amodei", "type": "Person", "aliases": []}, {"name": "OpenAI", "type": "Org", "aliases": []}], "relations": [{"source": "Dario Amodei", "target": "OpenAI", "type": "FORMERLY_WORKED_AT", "evidence": "Dario Amodei is described as former OpenAI staff", "confidence": 0.88}]}

@@ -1,0 +1,1 @@
+{"entities": [{"name": "Google", "type": "Thing", "aliases": []}, {"name": "Chip", "type": "Thing", "aliases": []}], "relations": [{"source": "Google", "target": "Chip", "type": "ASSOCIATED_WITH", "evidence": "eveloped a new heuristic for data centre scheduling, recovering on average 0.7% of Google's worldwide compute resources. === Chip design ===", "confidence": 0.35}]}
